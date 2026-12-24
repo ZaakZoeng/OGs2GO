@@ -1,0 +1,49 @@
+{
+  "run": "runs/basal-full-20261110T084623Z-ose7r644",
+  "species_order": [
+    "Dare",
+    "Neve",
+    "Clhe",
+    "Auco",
+    "TrH1",
+    "TrH2",
+    "HoH13",
+    "ClH23",
+    "Spla"
+  ],
+  "scientific_names": {
+    "Dare": "Danio rerio",
+    "Neve": "Nematostella vectensis",
+    "Clhe": "Clytia hemisphaerica",
+    "Auco": "Aurelia coerulea",
+    "TrH1": "Trichoplax adhaerens",
+    "TrH2": "Trichoplax sp. H2",
+    "HoH13": "Hoilungia hongkongensis",
+    "ClH23": "Cladtertia collaboinventa",
+    "Spla": "Spongilla (genus)"
+  },
+  "groups": {
+    "Dare": "Bilateria",
+    "Neve": "Cnidaria",
+    "Clhe": "Cnidaria",
+    "Auco": "Cnidaria",
+    "TrH1": "Placozoa",
+    "TrH2": "Placozoa",
+    "HoH13": "Placozoa",
+    "ClH23": "Placozoa",
+    "Spla": "Porifera"
+  },
+  "colors": {
+    "Bilateria": "#7C62A3",
+    "Cnidaria": "#D28C39",
+    "Placozoa": "#228C83",
+    "Porifera": "#517FA4"
+  },
+  "upset_top": 25,
+  "dpi": 180,
+  "formats": [
+    "png",
+    "pdf",
+    "svg"
+  ]
+}

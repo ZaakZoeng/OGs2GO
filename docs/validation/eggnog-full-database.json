@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "database_dir": "databases/eggnog-5.0.2",
+  "workdir": "runs/eggnog-full-validation-4cy1cplc",
+  "validated_utc": "2026-11-10T07:24:26.524965+00:00",
+  "sqlite_schema": {
+    "eggnog.db": {
+      "status": "passed",
+      "tables": [
+        "event",
+        "og",
+        "version",
+        "prots"
+      ],
+      "schema_version": 130
+    },
+    "eggnog.taxa.db": {
+      "status": "passed",
+      "tables": [
+        "stats",
+        "species",
+        "synonym",
+        "merged"
+      ],
+      "schema_version": 6
+    }
+  },
+  "sqlite_full_scan": "not_completed_extra_scan_stopped_due_to_cost",
+  "stage": "completed",
+  "database_version": "5.0.2",
+  "diamond_dbinfo": "passed",
+  "query_count": 7,
+  "annotation_rows": 7,
+  "positive_controls_annotated": 2,
+  "positive_controls_with_go": 1,
+  "demo_proteins_annotated": 5,
+  "annotation_file": "runs/eggnog-full-validation-4cy1cplc/full_database.emapper.annotations"
+}

@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "database_version": "5.0.2",
+  "manifest_sha256": "01da6b86aa2597439b75ff96666c4b18ca6851e71c1b63a0228584c3cf7c06a0",
+  "files": [
+    {
+      "name": "eggnog.taxa.db",
+      "bytes": 278003712,
+      "sha256": "84d56ba1cbb091cc4c4064ba0f8235020654ed50fd6d617f829c4e45551faffd",
+      "passed": true
+    },
+    {
+      "name": "eggnog.taxa.db.traverse.pkl",
+      "bytes": 6628719,
+      "sha256": "de7bb2b35489c9e5e1f2522575c8107ebd3d7117f8910dc6745aab68ac2d2173",
+      "passed": true
+    },
+    {
+      "name": "eggnog.db",
+      "bytes": 41370988544,
+      "sha256": "4d6857c129423889edcd607995b28d97944787a588224f31dd7f745fe9ef1e4f",
+      "passed": true
+    },
+    {
+      "name": "eggnog_proteins.dmnd",
+      "bytes": 9285439161,
+      "sha256": "f4b63db0313021e4a2ca1d47a6b3f7862a3c8c2016abf3b51ef5865e653642a7",
+      "passed": true
+    }
+  ],
+  "checked_utc": "2026-11-10T09:02:18.422399+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "eggnog": {
+    "mapper_version": "2.1.15",
+    "database_version": "5.0.2",
+    "data_dir": "databases/eggnog-5.0.2",
+    "search_backend": "diamond",
+    "verified_reference": "docs/validation/eggnog-download.json",
+    "validation_report": "docs/validation/eggnog-full-database.json",
+    "full_sqlite_scan_completed": false
+  },
+  "enrichment": {
+    "snapshot": "databases/enrichment/20261119T091703Z",
+    "go_obo": "databases/enrichment/20261119T091703Z/go.obo",
+    "kegg_links": "databases/enrichment/20261119T091703Z/ko_pathway_link.txt",
+    "kegg_names": "databases/enrichment/20261119T091703Z/ko_pathway_list.txt",
+    "manifest": "databases/enrichment/20261119T091703Z/manifest.json"
+  }
+}

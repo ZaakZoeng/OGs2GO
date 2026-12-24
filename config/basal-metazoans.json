@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "source": "demo/BasalMetazoans",
+  "manifest": "demo/BasalMetazoans/source-manifest.json",
+  "species_order": [
+    "Dare",
+    "Neve",
+    "Clhe",
+    "Auco",
+    "TrH1",
+    "TrH2",
+    "HoH13",
+    "ClH23",
+    "Spla"
+  ],
+  "smoke_proteins_per_species": 128,
+  "sampling": "lowest SHA256 of original protein ID, ordered by original ID",
+  "database": "databases/eggnog-5.0.2",
+  "versions": {
+    "python": "3.11.9",
+    "orthofinder": "3.1.5",
+    "cafe": "5.1.0",
+    "eggnog-mapper": "2.1.15",
+    "diamond": "2.0.15",
+    "famsa": "2.4.1",
+    "fasttree": "2.2.0"
+  },
+  "threads": {
+    "orthofinder": 16,
+    "cafe": 4,
+    "eggnog": 16
+  },
+  "timeout_seconds": 172800,
+  "cafe": {
+    "scope": "demo",
+    "max_family_size": 100,
+    "lambda_value": 0.01,
+    "time_unit": "artificial_units",
+    "limitation": "Synthetic ultrametric tree and arbitrary resolutions of input polytomies; workflow validation only, NOT research inference"
+  },
+  "repeatability": {
+    "cafe_pvalues": "stochastic; compare validity and family identity, not byte equality"
+  },
+  "normalization": {
+    "id": "species__original_id; original IDs preserved in protein_ids.tsv",
+    "sequence": "dot to X (unknown amino acid), length preserved; no other edits; source unchanged"
+  }
+}

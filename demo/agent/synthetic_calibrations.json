@@ -1,0 +1,17 @@
+{
+  "time_unit": "Ma",
+  "calibrations": [
+    {
+      "taxa": [
+        "Mycoplasma_agalactiae",
+        "Mycoplasma_gallisepticum",
+        "Mycoplasma_genitalium",
+        "Mycoplasma_hyopneumoniae"
+      ],
+      "age_min": 2.0,
+      "age_max": 2.0,
+      "source": "SYNTHETIC integration fixture: root age equals maximum topology depth; NOT an empirical estimate",
+      "kind": "synthetic"
+    }
+  ]
+}

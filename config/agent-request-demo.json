@@ -1,0 +1,16 @@
+{
+  "intent": "node_family_enrichment",
+  "inputs": {
+    "proteomes": "demo/ExampleData",
+    "substitution_tree": "demo/agent/synthetic_substitution_tree.nwk",
+    "calibrations": "demo/agent/synthetic_calibrations.json",
+    "scope": "demo",
+    "species": "Mycoplasma_genitalium",
+    "proteins": "demo/ExampleData/Mycoplasma_genitalium.faa",
+    "database": "demo/eggnog-test-data",
+    "node": "Mycoplasma_genitalium<4>",
+    "direction": "contraction",
+    "lambda_value": 0.01,
+    "threads": 4
+  }
+}

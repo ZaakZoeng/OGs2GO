@@ -1,0 +1,102 @@
+{
+  "description": "Official OrthoFinder proteomes + synthetic dating + small eggNOG fixture. Integration only, not research.",
+  "timeout_seconds": 1200,
+  "steps": [
+    {
+      "id": "orthology",
+      "tool": "orthology.infer",
+      "params": {
+        "proteomes": "demo/ExampleData",
+        "threads": 4
+      }
+    },
+    {
+      "id": "distribution",
+      "tool": "orthology.distribution",
+      "params": {
+        "counts": {
+          "$ref": "orthology.counts"
+        }
+      }
+    },
+    {
+      "id": "dating",
+      "tool": "phylogeny.date",
+      "params": {
+        "tree": "demo/agent/synthetic_substitution_tree.nwk",
+        "calibrations": "demo/agent/synthetic_calibrations.json",
+        "scope": "demo",
+        "branch_length_units": "substitutions_per_site"
+      }
+    },
+    {
+      "id": "evolution",
+      "tool": "families.evolution",
+      "params": {
+        "counts": {
+          "$ref": "orthology.counts"
+        },
+        "tree": {
+          "$ref": "dating.time_tree"
+        },
+        "provenance": {
+          "$ref": "dating.provenance"
+        },
+        "scope": "demo",
+        "threads": 2,
+        "lambda_value": 0.01
+      }
+    },
+    {
+      "id": "selection",
+      "tool": "families.select",
+      "params": {
+        "changes": {
+          "$ref": "evolution.changes"
+        },
+        "family_results": {
+          "$ref": "evolution.family_results"
+        },
+        "node": "Mycoplasma_genitalium<4>",
+        "direction": "contraction"
+      }
+    },
+    {
+      "id": "genes",
+      "tool": "families.genes",
+      "params": {
+        "orthogroups": {
+          "$ref": "orthology.orthogroups"
+        },
+        "families": {
+          "$ref": "selection.families"
+        },
+        "species": "Mycoplasma_genitalium"
+      }
+    },
+    {
+      "id": "annotation",
+      "tool": "annotation.eggnog",
+      "params": {
+        "proteins": "demo/ExampleData/Mycoplasma_genitalium.faa",
+        "database": "demo/eggnog-test-data",
+        "threads": 2
+      }
+    },
+    {
+      "id": "enrichment",
+      "tool": "enrichment.go",
+      "params": {
+        "genes": {
+          "$ref": "genes.genes"
+        },
+        "background": {
+          "$ref": "genes.background"
+        },
+        "gene_go": {
+          "$ref": "annotation.gene_go"
+        }
+      }
+    }
+  ]
+}

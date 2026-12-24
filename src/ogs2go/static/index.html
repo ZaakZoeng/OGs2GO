@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="/assets/logo.svg" />
+    <title>OGs2GO · 跨物种基因家族研究助手</title>
+    <link rel="stylesheet" href="/assets/style.css" />
+    <script defer src="/assets/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <button id="brand" aria-label="返回工作空间">
+          <svg width="39" height="39" viewBox="0 0 40 40">
+            <g fill="none" stroke-width="4.6">
+              <ellipse cx="20" cy="20" rx="17" ry="8.6" transform="rotate(-44 20 20)" stroke="#0f827c" />
+              <ellipse cx="20" cy="20" rx="17" ry="8.6" transform="rotate(44 20 20)" stroke="#284b76" />
+            </g>
+            <circle cx="20" cy="20" r="3.3" fill="#f29352" /></svg
+          >OGs<span>2</span>GO
+        </button>
+        <div class="vr"></div>
+        <label class="project-select"
+          ><svg viewBox="0 0 24 24"><path d="M3 6q0-2 2-2h5l2 3h8q1 0 1 2v9q0 2-2 2H5q-2 0-2-2Z" /></svg
+          ><select id="projects" aria-label="切换项目"></select
+        ></label>
+        <div class="spacer"></div>
+        <button class="quiet" id="help">使用指南</button><button id="new" class="primary">＋ 新建分析</button>
+      </div>
+    </header>
+    <main class="wrap" id="main"><p class="loading">正在读取项目…</p></main>
+    <dialog id="dialog"></dialog>
+    <div role="status" aria-live="polite" id="toast" hidden></div>
+    <div id="hover" hidden></div>
+    <footer class="wrap">
+      <span>OGs2GO · 真核生物跨物种基因家族功能解释</span><span id="version"></span>
+    </footer>
+  </body>
+</html>

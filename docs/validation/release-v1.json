@@ -1,0 +1,62 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-24",
+  "timezone": "Asia/Shanghai",
+  "platform": "Linux x86_64 under WSL",
+  "tests": {
+    "clean_venv": {
+      "passed": 43,
+      "skipped": 1,
+      "reason": "Optional R clusterProfiler environment not installed"
+    },
+    "configured_conda": {
+      "passed": 44,
+      "skipped": 0
+    }
+  },
+  "browser": {
+    "dataset": "synthetic preview, no external tools",
+    "species": 4,
+    "proteins": 436,
+    "orthogroups": 100,
+    "branches_checked": 6,
+    "default_n5_sigGain": {
+      "targets": 11,
+      "eligible": 51,
+      "terms": 9,
+      "significant": 2
+    },
+    "single_alba": {
+      "targets": 12,
+      "background": 116
+    },
+    "cross_species": true,
+    "html_download": true,
+    "remote_evidence_default": false
+  },
+  "upstream_demo": {
+    "status": "passed",
+    "runs": [
+      "official-demo-20261224-112058-_c1wj_qd",
+      "official-demo-20261224-112233-el2tv21k"
+    ],
+    "checks": {
+      "both_passed": true,
+      "versions": true,
+      "config_sha256": true,
+      "input_sha256": true,
+      "metrics": true,
+      "semantic_signatures": true
+    },
+    "metrics": {
+      "cafe_input_families": 388,
+      "eggnog_positive_annotation_rows": 2,
+      "eggnog_positive_go_rows": 1,
+      "eggnog_demo_annotation_rows": 3,
+      "species": 4,
+      "genes": 2733,
+      "orthogroups": 599
+    },
+    "scope": "same inputs, versions, explicit parameters, acceptance metrics, OG memberships, CAFE input counts and annotation content; excludes CAFE stochastic p-values and tree floating-point bytes"
+  }
+}

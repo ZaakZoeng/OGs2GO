@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Mycoplasma_agalactiae.faa",
+    "bytes": 371106,
+    "git_blob_sha1": "539f4aa50ae4d454fae1202d6e51cc70d412403e",
+    "sha256": "9642095416a1b9d33ae9d772df11668fd56ab3f4257d5c9fe699a881f38fc6f5",
+    "url": "https://raw.githubusercontent.com/davidemms/OrthoFinder/master/ExampleData/Mycoplasma_agalactiae.faa"
+  },
+  {
+    "name": "Mycoplasma_gallisepticum.faa",
+    "bytes": 381627,
+    "git_blob_sha1": "eeff17aff36c8a59e026a2033bf687952795c122",
+    "sha256": "6c4dd6973d75859800457cad6a99ee439cf65b1ea1db7fd38ea32fb2a9c41464",
+    "url": "https://raw.githubusercontent.com/davidemms/OrthoFinder/master/ExampleData/Mycoplasma_gallisepticum.faa"
+  },
+  {
+    "name": "Mycoplasma_genitalium.faa",
+    "bytes": 220016,
+    "git_blob_sha1": "b2f3b4a49ac9299ce3fe181462bbe5b155579013",
+    "sha256": "8baafc6098842ed635e0a849d5b62368448ff7329c743a4fddad650f378dbead",
+    "url": "https://raw.githubusercontent.com/davidemms/OrthoFinder/master/ExampleData/Mycoplasma_genitalium.faa"
+  },
+  {
+    "name": "Mycoplasma_hyopneumoniae.faa",
+    "bytes": 326878,
+    "git_blob_sha1": "6ebda4f088b3d371edccb387a6ff7c08daf5ce6c",
+    "sha256": "ca85886d054d9ba71b88839033152c95baa0c904d69b7d880fa8992b679e2330",
+    "url": "https://raw.githubusercontent.com/davidemms/OrthoFinder/master/ExampleData/Mycoplasma_hyopneumoniae.faa"
+  }
+]

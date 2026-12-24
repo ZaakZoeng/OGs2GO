@@ -1,0 +1,82 @@
+{
+  "status": "passed",
+  "checked_date_local": "2026-11-11",
+  "timezone": "Asia/Shanghai",
+  "source_run": "runs/basal-full-20261110T084623Z-ose7r644",
+  "output_directory": "runs/basal-plots-20261110T164623Z-u11zny26",
+  "summary": {
+    "species": 9,
+    "input_proteins": 204267,
+    "assigned_proteins": 184029,
+    "unassigned_proteins": 20238,
+    "orthogroups": 19235,
+    "universal_orthogroups": 3300,
+    "strict_single_copy_orthogroups": 142,
+    "single_species_orthogroups": 6990,
+    "nonempty_intersections": 287,
+    "upset_top_patterns": 25,
+    "upset_coverage": 0.8395632960748636,
+    "cafe_families": 7054,
+    "cafe_time_unit": "artificial_units",
+    "cafe_scope": "engineering_demo_only",
+    "annotation_rows": 169888,
+    "gene_go_pairs": 15838116,
+    "unique_GO_terms": 24476,
+    "unique_KO_terms": 10017,
+    "figures": 17
+  },
+  "formats": {
+    "png": 17,
+    "svg": 17,
+    "individual_pdf": 17,
+    "combined_pdf_pages": 17,
+    "html_gallery": true,
+    "tsv_tables": 13
+  },
+  "checks": {
+    "strict_single_copy_matches_orthofinder": true,
+    "orthogroup_intersections_conserve_total": true,
+    "cafe_node_ids_checked_against_native_report": true,
+    "cafe_expansion_counts_match_native_summary": true,
+    "annotation_rows_match_validated_run": true,
+    "gene_go_pairs_match_validated_run": true,
+    "statistics_tables_identical_across_independent_plot_runs": true,
+    "unit_tests_passed": 24,
+    "pdf_all_pages_have_text": true,
+    "visual_inspection": [
+      "contact_sheet",
+      "upset",
+      "venn",
+      "cafe_pie_tree"
+    ]
+  },
+  "versions": {
+    "matplotlib": "3.10.8",
+    "matplotlib-venn": "1.1.2",
+    "numpy": "2.4.6",
+    "biopython": "1.88",
+    "pillow": "13.0.0"
+  },
+  "table_sha256": {
+    "16_go_frequency.tsv": "ef9e058f434b5c9c863464306946b3fe0df3c158d9b25280b02e1fd7b5360c9a",
+    "17_kegg_ko_frequency.tsv": "0245ead1baffec53b36fcf8c396713c4b4b332d66f85f04dc09fbae66463d99e",
+    "annotation_coverage.tsv": "008657884438db9dfad02e43c88d037da425f225cd8678c0418a0efc48e6ba52",
+    "cafe_branch_summary.tsv": "873c6a952ab3363e34c28ad542d07f773a8fbd94451bcc30bc2a45c984060a68",
+    "cafe_node_mapping.tsv": "540b72da76f2b7ad77ad044632857762d613f3728ecd3dc0071abcc8858f02bf",
+    "cog_categories.tsv": "a9ae3130d220e71efcaa6ef029666eb8dcd58d03456d649697aa88fd2e8e81e6",
+    "intersections_all.tsv": "e54818ae5ee7aca1e77ed31a3ad58b5339b50a153cd6f4dc401c84e814f2b010",
+    "orthogroup_classification.tsv": "aa181bab4f12ce83077c8ed20e681ecd054deb1cbed99b3408bc1e31320fd4bd",
+    "pairwise_jaccard.tsv": "6baccd49ae269d3b3cd647733e424e7a559bd14bf98ff338e167531588f8bfd8",
+    "pairwise_shared_orthogroups.tsv": "f5be17afdcc872a6b13e29578ff9c93488dcfd76ef00a46c47958671b9336571",
+    "species_summary.tsv": "c034902f0fbe4fdc01ed5c9a4ea70ce3ca4f8c3920851e93a61db4c0639d80cf",
+    "strict_single_copy_orthogroups.tsv": "69a6a59dee203de96167b1e5808f979f53a8b6961bd05af277c777230303d2ba",
+    "venn_exact_regions.tsv": "671cdca33a75677bd2e428247483110327fd21e004c70f50b60af63edc698328"
+  },
+  "limitations": [
+    "No empirical time calibrations available: time axis uses original CAFE artificial_units, never Ma",
+    "OrthoFinder inferred tree and CAFE synthetic input topology are shown separately",
+    "CAFE changes describe all 7054 modeled families; no branch-specific significance claim",
+    "Protein counts retain isoforms; single-species presence does not imply evolutionary origin",
+    "GO/KO plots show annotation frequency, not enrichment; GO ancestors not propagated"
+  ]
+}

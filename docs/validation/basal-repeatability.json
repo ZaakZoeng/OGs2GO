@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "scope": "9-species research-derived fixed engineering sample; CAFE synthetic tree only",
+  "checked_utc": "2026-11-10T09:07:40.109Z",
+  "runs_directory": "runs/basal-smoke-20261110T084413Z-5a67onxf",
+  "replicates": 2,
+  "repeatability": "passed_two_independent_runs",
+  "config_sha256": "5c4ddb3652f25456f34c443f7d58a9e973da47c4ee3d5e5790efa23b2c2bb546",
+  "source_manifest_sha256": "f8767ce3a560ebbc9f23ef03c2d5ab4caefbbce47a64b8d629a54031c288015c",
+  "source_proteins": 204267,
+  "sample_proteins_per_species": 128,
+  "metrics": [
+    {
+      "species": 9,
+      "input_proteins": 1152,
+      "orthogroups": 118,
+      "cafe_families": 23,
+      "annotation_rows": 943
+    },
+    {
+      "species": 9,
+      "input_proteins": 1152,
+      "orthogroups": 118,
+      "cafe_families": 23,
+      "annotation_rows": 943
+    }
+  ],
+  "deterministic_signatures": {
+    "orthogroup_membership": "3e60b94a3e88a7b0fd169cd45dcac55f07fbe1856f75fc51698cec78995327b3",
+    "orthogroup_counts": "27ddbac0cd2c3a5832b6d78eab684282aae933cb21dc3afa112d64a48474bc01",
+    "species_tree_clades": "61f21d3aac532b2c72a7c29df2ee1c3709f5112d33041558ba7a0fb04aa23072",
+    "cafe_input": "04c385e51d9a1c3a9755b393015ffe5c2314a4cf5ff7801ccd72f23b108812e1",
+    "eggnog_annotations": "03da96ded84ee23939c65e618bf49b56c654693615c4641097c98325b2b79bbb",
+    "gene_go": "32f5208fa8e1cfa564083551b9e06f6aa42c4bf334faefc5344c068052308b7b"
+  },
+  "all_deterministic_signatures_equal": true,
+  "gene_go_pairs": 83940,
+  "cafe_pvalues": "validated range and family identity; excluded from byte equality due to simulation randomness",
+  "database_integrity": {
+    "status": "passed",
+    "report": "docs/validation/basal-database-integrity.json"
+  },
+  "resume_verification": "passed; completed tool stages reused after input/output checksum checks",
+  "unit_tests": {
+    "passed": 19,
+    "command": "python -m unittest discover -s tests -v"
+  },
+  "full_run": {
+    "workdir": "runs/basal-full-20261110T084623Z-ose7r644",
+    "status_at_check": "passed",
+    "repeats": 1,
+    "started_utc": "2026-11-10T08:46:23.997100+00:00",
+    "completed_utc": "2026-11-10T10:43:33.708595+00:00",
+    "metrics": {
+      "species": 9,
+      "input_proteins": 204267,
+      "orthogroups": 19235,
+      "cafe_families": 7054,
+      "annotation_rows": 169888
+    },
+    "gene_go_pairs": 15838116,
+    "full_repeatability": "not_tested_single_run",
+    "cafe_scope": "workflow_validation_only"
+  }
+}

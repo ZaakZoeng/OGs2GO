@@ -1,0 +1,131 @@
+{
+  "status": "passed",
+  "validated_at": "2026-11-10T08:47:03.617942+00:00",
+  "report": "runs/workflow-20261110T084129Z-79zkusfu/report.json",
+  "report_sha256": "9484452cc8f0ef087cdcbb9b54a2818260327724992976c087032845dc1f0e88",
+  "checks": {
+    "all_eight_tools_passed": true,
+    "orthogroups_599": true,
+    "shared_274_single_copy_250": true,
+    "chronos_converged_ultrametric": true,
+    "demo_scope": true,
+    "cafe_388_families": true,
+    "source_hashes_match": true,
+    "artifact_hashes_match": true
+  },
+  "metrics": {
+    "orthology": {
+      "species": 4,
+      "orthogroups": 599
+    },
+    "distribution": {
+      "orthogroups": 599,
+      "species": 4,
+      "shared_by_all": 274,
+      "single_copy_all_species": 250,
+      "extant_single_species_only": 84
+    },
+    "dating": {
+      "R_version": "R version 4.5.3 (2026-03-11)",
+      "ape_version": "5.8.1",
+      "ultrametric": true,
+      "root_age": 2,
+      "warnings": [],
+      "convergence": true,
+      "optimizer_message": "both X-convergence and relative convergence (5)",
+      "iterations": 1,
+      "PHIIC": {
+        "logLik": -1.6823,
+        "k": 8,
+        "lambda": 1,
+        "PHIIC": 19.3646
+      }
+    },
+    "evolution": {
+      "kept_families": 388,
+      "excluded_families": 211,
+      "lambda_estimated": false,
+      "scope": "demo",
+      "time_unit": "Ma"
+    },
+    "selection": {
+      "selected": 41,
+      "tested_families": 388,
+      "node": "Mycoplasma_genitalium<4>",
+      "direction": "contraction",
+      "interpretation": "Branch copy change among globally significant families; NOT branch-specific significance"
+    },
+    "genes": {
+      "species": "Mycoplasma_genitalium",
+      "foreground": 1,
+      "background": 417,
+      "background_definition": "All genes assigned to orthogroups in this species; unassigned genes excluded"
+    },
+    "annotation": {
+      "database_components": {
+        "eggnog.db": 19570688,
+        "eggnog.taxa.db": 90112,
+        "eggnog.taxa.db.traverse.pkl": 6628719,
+        "eggnog_proteins.dmnd": 3603241
+      },
+      "annotation_rows": 3,
+      "gene_go_pairs": 93,
+      "gene_id_namespace": "input FASTA IDs; keep each species separate"
+    },
+    "enrichment": {
+      "foreground": 1,
+      "background": 417,
+      "tested_terms": 31,
+      "unmapped_foreground": 1,
+      "unmapped_background": 414,
+      "ontology_propagation": false,
+      "statistical_unit": "gene",
+      "background_policy": "All supplied background genes, including unmapped genes",
+      "limitations": "Explicit eggNOG GO mappings only; no ontology propagation, GO term names or GO hierarchy correction"
+    }
+  },
+  "source_sha256": {
+    "agent.py": "65d26724e110c5dbafb2882772944f05a6057cbaa554d6adff2d17a1aa805be4",
+    "chronos.R": "a4d5226138342837ae0c96a7dbbb000dd7493da289e3f48efce1abcbc9e16771",
+    "cli.py": "b59680a638c41e8de2e84d16aa861850c21bedc0953dc683a18d5e750cbb9219",
+    "core.py": "94cbfa9dbdef7e247596415fafbe3581b80f092188d62288b65933ef37b0a8fe",
+    "tools.py": "8457baf1cf0badcbf5db31c694b9fcbd4823e214a20a0bd13b599bf56a8fbc98",
+    "__init__.py": "8d4ed406e598486a4f7506669fd640da0068bb2103215ed48388f78563159811",
+    "__main__.py": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4"
+  },
+  "limitations": [
+    "Artificial branch lengths and calibration ages: integration only",
+    "Small eggNOG fixture has no mapped foreground GO; no biological enrichment conclusion",
+    "Structured deterministic planner; no language model service configured"
+  ],
+  "full_database_adapter": {
+    "report": "runs/workflow-20261110T084004Z-z2jusjvd/report.json",
+    "report_sha256": "dfb3de3023e9dd685ce67697545e839f70720a3ed98f2131b4d85c1feefe1a8e",
+    "metrics": {
+      "annotation": {
+        "database_components": {
+          "eggnog.db": 41370988544,
+          "eggnog.taxa.db": 278003712,
+          "eggnog.taxa.db.traverse.pkl": 6628719,
+          "eggnog_proteins.dmnd": 9285439161
+        },
+        "annotation_rows": 469,
+        "gene_go_pairs": 1255,
+        "gene_id_namespace": "input FASTA IDs; keep each species separate"
+      },
+      "enrichment": {
+        "foreground": 1,
+        "background": 417,
+        "tested_terms": 387,
+        "unmapped_foreground": 1,
+        "unmapped_background": 382,
+        "ontology_propagation": false,
+        "statistical_unit": "gene",
+        "background_policy": "All supplied background genes, including unmapped genes",
+        "limitations": "Explicit eggNOG GO mappings only; no ontology propagation, GO term names or GO hierarchy correction"
+      }
+    },
+    "status": "passed",
+    "interpretation": "Real annotation database on demo proteins; foreground still comes from artificial dating test"
+  }
+}

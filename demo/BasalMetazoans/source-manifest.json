@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Auco.protein.fasta",
+    "bytes": 15651543,
+    "sha256": "2988c0eb08be790a9e7e31db365956b5bf42f1dfc52d8c7326e90fc85e806706",
+    "proteins": 29936
+  },
+  {
+    "name": "ClH23.protein.fasta",
+    "bytes": 6998517,
+    "sha256": "49ba10990019218f041ad64b8e592f78f7e1ac4f61d913792c4d5336ebd1a7c5",
+    "proteins": 12021
+  },
+  {
+    "name": "Clhe.protein.fasta",
+    "bytes": 13904013,
+    "sha256": "333e7a0860749dd0ffe0bd6d0f3da330411c6e54fba0f607bb1c15064e6a6990",
+    "proteins": 30403
+  },
+  {
+    "name": "Dare.protein.fasta",
+    "bytes": 40563227,
+    "sha256": "886a8c6bb0c233f53c764ad5755fd66b38ea06d7fe4cc6bf59d2966cc09a44ff",
+    "proteins": 53509
+  },
+  {
+    "name": "HoH13.protein.fasta",
+    "bytes": 6949280,
+    "sha256": "a16ac52acf4536bcc6e31ea3df6b66815beec0dafd583c3c0279bdf8577bbc9b",
+    "proteins": 12011
+  },
+  {
+    "name": "Neve.protein.fasta",
+    "bytes": 9625789,
+    "sha256": "a134fe865d4c104101416afefaf09d1c75585deb213dc004d6bc6fe1ac128ada",
+    "proteins": 21496
+  },
+  {
+    "name": "Spla.protein.fasta",
+    "bytes": 5408860,
+    "sha256": "03544a994ca08e9f6e5973b90609a8a615de558e9ca1e1753d8e009ec44a876c",
+    "proteins": 19390
+  },
+  {
+    "name": "TrH1.protein.fasta",
+    "bytes": 6168565,
+    "sha256": "4a9de520b35bf17ab2410bcc2aeee0f5f732a48a1a934f1410e16f50868f9ebf",
+    "proteins": 13316
+  },
+  {
+    "name": "TrH2.protein.fasta",
+    "bytes": 6954062,
+    "sha256": "7a6739801049865c0f389d07f3d4706a77ac174548458b54eba1a27703f5e061",
+    "proteins": 12185
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-24",
+  "timezone": "Asia/Shanghai",
+  "files": {
+    "config/demo.json": "d63f50ba9a56ebbf7f341ee1c9499205a67307f7932f34cee9f9302b3fb8eeb2",
+    "environment/conda-linux-64.explicit.txt": "02c1bb2f083a972b1ca50358b60a203f707dbd2fe872f4a9de65d7feac22c090",
+    "scripts/run_official_demo.py": "18bb3f33da6f76caadde350b4a417b65a5b06438388b3a8c0a35d3edbecb0591",
+    "scripts/compare_demo_runs.py": "81fd54b8770b18bff39fa599e3cb1d7e710ab1cbe1d24f3a296e1ddae8cf73a9",
+    "scripts/validate_demo_repeatability.py": "b51e2aee0a4a05b61d2a3d371b21860763bbffc1ab4e2e38dd2ee9bd5f4dc522",
+    "demo/source-manifest.json": "5d8dd2baed14ddfa342b38d617e7214d1b47f36bee9d1a605459489752796345",
+    "demo/eggnog-fixture-sources.json": "8e7aa4ab8a83532bcd97b6ed46d30345d3dbcd90c0170e6f698c40828b90d1ab",
+    "scripts/download_official_demo.py": "392275b10ba82797531895ba1ddf30aa419a4b7d076d653ffa288e5a6181bdcf",
+    "scripts/download_eggnog_fixture.py": "64a2993282021adeedd183c1f411ac4cb837cacd37d2183e6d5944cc0f130082"
+  }
+}

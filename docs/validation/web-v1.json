@@ -1,0 +1,360 @@
+{
+  "status": "passed",
+  "local_date": "2026-12-24",
+  "timezone": "Asia/Shanghai",
+  "version": "1.0.0",
+  "tools": {
+    "orthofinder": "3.1.5",
+    "cafe": "5.1.0",
+    "eggnog_mapper": "2.1.15",
+    "database": "5.0.2",
+    "diamond": "2.0.15",
+    "model": "Qwen3-4B-Q4_K_M.gguf"
+  },
+  "unit_tests": {
+    "passed": 43,
+    "command": "python -m unittest discover -s tests -v"
+  },
+  "browser": {
+    "name": "Chrome",
+    "viewports": [
+      [
+        1440,
+        950
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "tested": [
+      "question -> N16 sigGain -> ORA -> 12 supporting OGs in top row",
+      "open saved cross-species report and switch to Auco",
+      "open linked local answer",
+      "export and reopen standalone HTML including three ORA modes, 11 reference entries and resolvable citation anchors",
+      "open the three TimeTree links as report elements and calculate Dare gain",
+      "switch to undated job and return to nine-species run"
+    ],
+    "example": "runs/web/basal/OGs2GO-example.html"
+  },
+  "reference_ages_Ma": [
+    {
+      "pair": [
+        "1962980",
+        "252671"
+      ],
+      "source": "https://www.timetree.org/pairwise/v6/1962980/252671",
+      "age": 548,
+      "retrieved": "2026-12-23T18:53:50.677412+00:00"
+    },
+    {
+      "pair": [
+        "45351",
+        "1962980"
+      ],
+      "source": "https://www.timetree.org/pairwise/v6/45351/1962980",
+      "age": 569,
+      "retrieved": "2026-12-23T18:53:53.052557+00:00"
+    },
+    {
+      "pair": [
+        "7955",
+        "1962980"
+      ],
+      "source": "https://www.timetree.org/pairwise/v6/7955/1962980",
+      "age": 682,
+      "retrieved": "2026-12-23T18:53:55.387510+00:00"
+    }
+  ],
+  "database_SHA256_matches_previous_run": [
+    "eggnog.db",
+    "eggnog_proteins.dmnd",
+    "eggnog.taxa.db",
+    "eggnog.taxa.db.traverse.pkl"
+  ],
+  "fixtures_verified_byte_for_byte": [
+    "6573ca4bc1493ecf",
+    "2122094bfce336db"
+  ],
+  "checks": [
+    {
+      "status": "passed",
+      "verified_utc": "2026-12-23T19:20:51.733145+00:00",
+      "version": "1.0.0",
+      "model_ready": true,
+      "project": {
+        "key": "basal",
+        "proteins": 204267,
+        "groups": 19235,
+        "annotated": 169888,
+        "shared": 3300,
+        "single": 142,
+        "cafe": true,
+        "eligible": 7054,
+        "goVersion": "releases/2026-07-26",
+        "inputs": {
+          "Dare": 53509,
+          "Neve": 21496,
+          "Clhe": 30403,
+          "Auco": 29936,
+          "TrH1": 13316,
+          "TrH2": 12185,
+          "HoH13": 12011,
+          "ClH23": 12021,
+          "Spla": 19390
+        },
+        "branches_checked": 16,
+        "dating": "demo"
+      },
+      "records": [
+        {
+          "record": "c77dc51e26b224d2",
+          "mode": "single",
+          "tests": [
+            {
+              "label": "Auco",
+              "n": 86,
+              "N": 29936,
+              "mapped": 44,
+              "tested": 11501,
+              "significant": 504
+            }
+          ]
+        },
+        {
+          "record": "6962ee8f02bfb386",
+          "mode": "cross",
+          "tests": [
+            {
+              "label": "Dare",
+              "n": 221,
+              "N": 53509,
+              "mapped": 193,
+              "tested": 15285,
+              "significant": 364
+            },
+            {
+              "label": "Neve",
+              "n": 102,
+              "N": 21496,
+              "mapped": 29,
+              "tested": 10095,
+              "significant": 385
+            },
+            {
+              "label": "Clhe",
+              "n": 96,
+              "N": 30403,
+              "mapped": 32,
+              "tested": 11080,
+              "significant": 377
+            },
+            {
+              "label": "Auco",
+              "n": 204,
+              "N": 29936,
+              "mapped": 60,
+              "tested": 11501,
+              "significant": 438
+            },
+            {
+              "label": "TrH1",
+              "n": 12,
+              "N": 13316,
+              "mapped": 7,
+              "tested": 8656,
+              "significant": 103
+            },
+            {
+              "label": "TrH2",
+              "n": 10,
+              "N": 12185,
+              "mapped": 7,
+              "tested": 8597,
+              "significant": 116
+            },
+            {
+              "label": "HoH13",
+              "n": 9,
+              "N": 12011,
+              "mapped": 6,
+              "tested": 8597,
+              "significant": 53
+            },
+            {
+              "label": "ClH23",
+              "n": 10,
+              "N": 12021,
+              "mapped": 7,
+              "tested": 8675,
+              "significant": 112
+            },
+            {
+              "label": "Spla",
+              "n": 8,
+              "N": 19390,
+              "mapped": 4,
+              "tested": 9992,
+              "significant": 24
+            }
+          ]
+        },
+        {
+          "record": "a8bb339a0ffc8e29",
+          "mode": "node",
+          "tests": [
+            {
+              "label": "OG",
+              "n": 314,
+              "N": 5701,
+              "mapped": 249,
+              "tested": 9658,
+              "significant": 0
+            }
+          ]
+        },
+        {
+          "record": "0ba341362c076ddc",
+          "engine": "Qwen3 4B · 本机推理",
+          "providers": {
+            "Europe PMC": "4 条",
+            "Crossref": "4 条",
+            "UniProt": "2 条",
+            "QuickGO": "1 条"
+          },
+          "checks": {
+            "duplicate_identifiers": 0,
+            "definition_match": true
+          },
+          "references": 11,
+          "linked": "c77dc51e26b224d2"
+        }
+      ]
+    },
+    {
+      "status": "passed",
+      "verified_utc": "2026-12-23T19:16:40.927104+00:00",
+      "version": "1.0.0",
+      "model_ready": true,
+      "project": {
+        "key": "6573ca4bc1493ecf",
+        "proteins": 192,
+        "groups": 50,
+        "annotated": 189,
+        "shared": 43,
+        "single": 43,
+        "cafe": false,
+        "eligible": 0,
+        "goVersion": "releases/2026-07-26",
+        "inputs": {
+          "Dare": 48,
+          "Auco": 48,
+          "Neve": 48,
+          "Clhe": 48
+        },
+        "state": "done",
+        "orthology": {
+          "species": 4,
+          "orthogroups": 50
+        },
+        "annotation": {
+          "database_components": {
+            "eggnog.db": 41370988544,
+            "eggnog.taxa.db": 278003712,
+            "eggnog.taxa.db.traverse.pkl": 6628719,
+            "eggnog_proteins.dmnd": 9285439161
+          },
+          "annotation_rows": 189,
+          "gene_go_pairs": 17016,
+          "gene_id_namespace": "input FASTA IDs; keep each species separate"
+        }
+      },
+      "records": []
+    },
+    {
+      "status": "passed",
+      "verified_utc": "2026-12-23T19:16:40.951379+00:00",
+      "version": "1.0.0",
+      "model_ready": true,
+      "project": {
+        "key": "2122094bfce336db",
+        "proteins": 3299,
+        "groups": 429,
+        "annotated": 3261,
+        "shared": 250,
+        "single": 49,
+        "cafe": true,
+        "eligible": 321,
+        "goVersion": "releases/2026-07-26",
+        "inputs": {
+          "Dare": 1094,
+          "Auco": 784,
+          "Neve": 645,
+          "Clhe": 776
+        },
+        "branches_checked": 6,
+        "dating": "TimeTree 6 · 每个节点选两侧各一个代表种的研究中位数，探索性参考，可能含代理类群",
+        "state": "done",
+        "orthology": {
+          "species": 4,
+          "orthogroups": 429
+        },
+        "annotation": {
+          "database_components": {
+            "eggnog.db": 41370988544,
+            "eggnog.taxa.db": 278003712,
+            "eggnog.taxa.db.traverse.pkl": 6628719,
+            "eggnog_proteins.dmnd": 9285439161
+          },
+          "annotation_rows": 3261,
+          "gene_go_pairs": 387374,
+          "gene_id_namespace": "input FASTA IDs; keep each species separate"
+        },
+        "evolution": {
+          "kept_families": 321,
+          "excluded_families": 108,
+          "lambda_estimated": true,
+          "scope": "research",
+          "time_unit": "Ma"
+        }
+      },
+      "records": [
+        {
+          "record": "83dbf69e4c6412c3",
+          "mode": "node",
+          "tests": [
+            {
+              "label": "OG",
+              "n": 144,
+              "N": 321,
+              "mapped": 135,
+              "tested": 1908,
+              "significant": 117
+            }
+          ]
+        },
+        {
+          "record": "640ceae3007bbd5c",
+          "engine": "Qwen3 4B · 本机推理",
+          "providers": {
+            "Europe PMC": "4 条",
+            "Crossref": "4 条",
+            "UniProt": "2 条"
+          },
+          "checks": {
+            "duplicate_identifiers": 0,
+            "definition_match": null
+          },
+          "references": 10,
+          "linked": null
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Local, single-user acceptance only.",
+    "BasalMetazoans uses an artificial tree. Both 4-species projects use deliberately selected protein subsets.",
+    "TimeTree representative medians are exploratory. No biological inference should be made from these fixtures.",
+    "The reference checks do not test semantic entailment or experimental validity."
+  ]
+}

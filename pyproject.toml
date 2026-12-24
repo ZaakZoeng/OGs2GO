@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ogs2go"
+version = "1.0.0"
+description = "Local workbench for cross-species orthogroups, gene family evolution and GO enrichment"
+readme = "README.md"
+license = {file = "LICENSE"}
+keywords = ["comparative-genomics", "orthogroups", "gene-ontology", "enrichment"]
+requires-python = ">=3.11"
+dependencies = ["biopython>=1.85", "scipy>=1.11", "numpy>=1.26", "bottle==0.13.4", "cheroot>=11,<12", "requests>=2.31"]
+
+[project.urls]
+Repository = "https://github.com/ZaakZoeng/OGs2GO"
+Issues = "https://github.com/ZaakZoeng/OGs2GO/issues"
+
+[project.scripts]
+ogs2go = "ogs2go.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ogs2go = ["*.R", "static/*"]

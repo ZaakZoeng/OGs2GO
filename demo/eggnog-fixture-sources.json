@@ -1,0 +1,42 @@
+[
+  {
+    "path": "tests/fixtures/eggnog.db",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "9ed31352ce6ab0f38595b5c9328e8921017bd12a",
+    "size": 19570688,
+    "url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/git/blobs/9ed31352ce6ab0f38595b5c9328e8921017bd12a"
+  },
+  {
+    "path": "tests/fixtures/eggnog.taxa.db",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "136b907a3e0843d6874b4ecb58bf0a51a5efac4a",
+    "size": 90112,
+    "url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/git/blobs/136b907a3e0843d6874b4ecb58bf0a51a5efac4a"
+  },
+  {
+    "path": "tests/fixtures/eggnog.taxa.db.traverse.pkl",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "e1e3d6590815c3f59cf020c37debe5db3615270d",
+    "size": 6628719,
+    "url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/git/blobs/e1e3d6590815c3f59cf020c37debe5db3615270d"
+  },
+  {
+    "path": "tests/fixtures/eggnog_proteins.dmnd",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "356f6a2235a1a5bb492bbcace11944b327cdbd1e",
+    "size": 3603241,
+    "url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/git/blobs/356f6a2235a1a5bb492bbcace11944b327cdbd1e"
+  },
+  {
+    "path": "tests/fixtures/test_queries.fa",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "32796fad3091f52f6efd7b5955b9e52f397b01fe",
+    "size": 1188,
+    "url": "https://api.github.com/repos/eggnogdb/eggnog-mapper/git/blobs/32796fad3091f52f6efd7b5955b9e52f397b01fe"
+  }
+]

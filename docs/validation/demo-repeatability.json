@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "runs": [
+    "runs/official-demo-20261110-164836-fghl7t3l",
+    "runs/official-demo-20261110-165134-fgm0_5pg"
+  ],
+  "checks": {
+    "both_passed": true,
+    "versions": true,
+    "config_sha256": true,
+    "input_sha256": true,
+    "metrics": true,
+    "semantic_signatures": true
+  },
+  "metrics": {
+    "cafe_input_families": 388,
+    "eggnog_positive_annotation_rows": 2,
+    "eggnog_positive_go_rows": 1,
+    "eggnog_demo_annotation_rows": 3,
+    "species": 4,
+    "genes": 2733,
+    "orthogroups": 599
+  },
+  "scope": "same inputs, versions, explicit parameters, acceptance metrics, OG memberships, CAFE input counts and annotation content; excludes CAFE stochastic p-values and tree floating-point bytes"
+}

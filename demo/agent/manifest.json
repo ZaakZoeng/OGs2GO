@@ -1,0 +1,15 @@
+{
+  "scope": "synthetic integration fixtures only",
+  "files": [
+    {
+      "name": "synthetic_substitution_tree.nwk",
+      "sha256": "0591fabdf746b69afb85ac357dbf6f2ce837ab3c6a9db724dcbf8bb3796940c9",
+      "size": 127
+    },
+    {
+      "name": "synthetic_calibrations.json",
+      "sha256": "bc1aa0fa9647f1965096c54ec171aedec81e6ad5b270e82c8102739713e86d2b",
+      "size": 408
+    }
+  ]
+}

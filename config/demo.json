@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "versions": {
+    "python": "3.11.9",
+    "orthofinder": "3.1.5",
+    "cafe": "5.1.0",
+    "eggnog-mapper": "2.1.15",
+    "diamond": "2.0.15"
+  },
+  "orthofinder": {
+    "args": [
+      "-t",
+      "4",
+      "-a",
+      "2",
+      "-S",
+      "diamond",
+      "-M",
+      "msa",
+      "-A",
+      "famsa",
+      "-T",
+      "fasttree",
+      "-I",
+      "1.2"
+    ]
+  },
+  "cafe": {
+    "max_family_size": 100,
+    "lambda": "0.01",
+    "cores": "2",
+    "pvalue": "0.05",
+    "tree_units": "artificial_topological_units_for_demo_only"
+  },
+  "emapper": {
+    "args": [
+      "--cpu",
+      "2",
+      "--sensmode",
+      "sensitive",
+      "--dmnd_iterate",
+      "yes",
+      "--evalue",
+      "0.001"
+    ]
+  },
+  "timeout_seconds": 900,
+  "expected": {
+    "species": 4,
+    "genes": 2733,
+    "orthogroups": 599,
+    "cafe_input_families": 388,
+    "eggnog_positive_annotation_rows": 2,
+    "eggnog_positive_go_rows": 1,
+    "eggnog_demo_annotation_rows": 3
+  }
+}
